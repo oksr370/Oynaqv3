@@ -170,3 +170,8 @@ Bu çalışma ortamında Socket.IO paketleri indirilemediği için iki istemciyl
 - Yeni **Kıyaslama** oyunu eklendi: takipçi, servet, kozmetik, teknoloji, otomobil ve oyuncak karşılaştırmaları.
 - **Kaç Para?** havuzu genişletildi: makyaj/kozmetik, oyuncak/LEGO, oyuncak araba, otomobil, ev-yaşam, teknoloji, sosyal medya ve servet soruları eklendi. Sorulara konu/ürün fotoğrafı eklendi.
 - Kontroller: `node --check server.js`, HTML JavaScript sözdizimi kontrolü ve `npm test` başarılı.
+
+## 2026-12-13
+
+- Oyun listesi kategorilere ayrıldı, arama ve kategori çubuğu eklendi.
+- **Hangisi Daha Büyük?** ve **Ünlü Yüzü Birleştir** baştan yazıldı. Ayrıntılar: `CHANGELOG-2026-12-13.md`.
